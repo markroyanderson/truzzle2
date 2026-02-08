@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>TRUZZLE - Grid Puzzle</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand">
+        <h1>TRUZZLE</h1>
+        <p class="tagline">Grid Logic Puzzles</p>
+      </div>
+
+      <div class="top-actions">
+        <div class="level-display">
+          Level <span id="current-level">1</span> / <span id="total-levels">20</span>
+        </div>
+        <button id="reset-btn" class="btn btn-ghost">Reset</button>
+        <button id="hint-btn" class="btn btn-ghost">Hint</button>
+      </div>
+    </header>
+
+    <main class="game-layout">
+      <section class="board-panel">
+        <div id="grid-container" class="grid-container" aria-label="Puzzle board"></div>
+      </section>
+
+      
+<section class="piece-panel">
+  <div class="dock-controls">
+    <div class="selected-info">
+      <div class="label">Selected</div>
+      <div id="selected-piece-name" class="name">Tap a piece below</div>
+    </div>
+
+    <div class="big-controls">
+      <button id="rotate-selected" class="btn btn-big" disabled aria-label="Rotate selected piece">↻ Rotate</button>
+      <button id="flip-selected" class="btn btn-big" disabled aria-label="Flip selected piece">⇄ Flip</button>
+    </div>
+  </div>
+
+  <div class="pieces-strip">
+    <div class="strip-title">Pieces</div>
+    <div id="pieces-list" class="pieces-list" aria-label="Available pieces"></div>
+  </div>
+
+  <div class="nav-row">
+    <button id="prev-level" class="btn btn-nav">← Prev</button>
+    <button id="next-level" class="btn btn-nav">Next →</button>
+  </div>
+</section>
+
+    </main>
+
+    <div id="victory-modal" class="modal hidden">
+      <div class="modal-content">
+        <h2>Level Complete! 🎉</h2>
+        <p>Great job solving this puzzle!</p>
+        <button id="continue-btn" class="btn btn-primary">Continue</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
